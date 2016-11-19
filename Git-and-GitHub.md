@@ -1,0 +1,1 @@
+TODO: Guide and notes for getting started with Git, Git clients, and GitHub.
