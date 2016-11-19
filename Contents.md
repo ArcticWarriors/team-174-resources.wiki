@@ -1,1 +1,0 @@
-This wiki contains learning materials and other resources for the FIRST Robotics Competition.
