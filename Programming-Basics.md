@@ -1,0 +1,1 @@
+TODO: Overview of basic topics in programming. Variables, conditionals, boolean algebra.
