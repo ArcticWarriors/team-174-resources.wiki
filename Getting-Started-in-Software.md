@@ -1,1 +1,0 @@
-TODO: Guide for getting started as a robot software developer.
