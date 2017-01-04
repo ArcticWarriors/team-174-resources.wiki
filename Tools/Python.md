@@ -32,17 +32,4 @@ The more old-school way to do this, is to download the source code, and use the 
 NOTE: You will probably need to install "Microsoft Visual C++ Compiler for Python 2.7" for the install tools to work.  So if you get errors go to the site the error message says to download and install the required files.  (i.e. http://aka.ms/vcpython27)
 
 ## Python Tools
-
-### PyDev
-PyDev is an Eclipse plugin that does syntax highlighting, auto-completion and all that other good IDE stuff for python.  Their instructions are here, if you need more help, let me know.  
-On the website scroll down to “Installing with the update site” and follow the instructions there.
-http://www.pydev.org/manual_101_install.html 
-
-### numpy
-numpy is a numeric processing engine that works very similar to MATLAB under the hood.  It is very fast and efficient at matrix multiplication and doing some array manipulation.  This is required for matplotlib to work, and if you follow those instructions you should get this as well.
-
-### Matplotlib
-Matplotlib is a tool that allows us to create dynamic plots with python.  It uses a similar syntax to MATLAB, and can be used as a replacement for it.  I used pip to install this on my new computer
-
-### Django
-Django is a tool that allows us to create a decently complicated backend for a webservice.  Websites like Instagram, Pintrest and the Onion all use Django to power their websites.  We have a whole page dedicated to [Django](https://github.com/ArcticWarriors/snobot2015/wiki/Django) located here
+We use several python tools and extensions, which are detailed [here](PythonExtensions)
