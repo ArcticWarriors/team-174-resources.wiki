@@ -1,0 +1,1 @@
+The Arctic Warriors use an electronic scouting system written in Python and using a Django backend, which can be found [here](https://github.com/ArcticWarriors/scouting-app-2016)
