@@ -1,6 +1,3 @@
-
-## FRC Plugins
-
 FIRST has some plugins for Eclipse that add capabilities for programming our robot. To install them start Eclipse and then:
 
 1. Select "Help"
