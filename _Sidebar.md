@@ -9,7 +9,7 @@
 * [Git and GitHub](Git-and-GitHub)
 
 **Java**
-* [174 Java Coding Style](JavaCodingstyle)
+* [Coding Style](JavaCodingstyle)
 * [Fixing Eclipse Warnings](JavaWarnings)
 
 ### Software
