@@ -8,7 +8,7 @@
 * [Python](Python)
 * [Git and GitHub](Git-and-GitHub)
 
-#### Java
+**Java**
 * [174 Java Coding Style](JavaCodingstyle)
 * [Fixing Eclipse Warnings](JavaWarnings)
 
