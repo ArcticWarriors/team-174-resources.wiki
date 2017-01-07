@@ -1,0 +1,6 @@
+* [Game and Season Info](http://www.firstinspires.org/robotics/frc/game-and-season)
+* [FRC Control System 2017](https://wpilib.screenstepslive.com/s/4485)
+    * [Getting Started with the 2017 Control System](https://wpilib.screenstepslive.com/s/4485/m/13503)
+    * [FRC Java Programming](https://wpilib.screenstepslive.com/s/4485/m/13809)
+        * [Installing Eclipse](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599681-installing-eclipse-c-java)
+    * [FRC Control System Hardware](https://wpilib.screenstepslive.com/s/4485/m/24166)
