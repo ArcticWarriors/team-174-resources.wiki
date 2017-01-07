@@ -1,5 +1,4 @@
-
-## Tools to Install
+Download and install these tools in order:
 
 1. [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 1. [Eclipse](Eclipse)
