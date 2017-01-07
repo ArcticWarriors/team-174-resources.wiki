@@ -1,5 +1,3 @@
-# Python
-
 Python is a very powerful scripting language, that doesn't have a lot of the cumbersome syntax of C++ or Java.  On the team, we currently use it for plotting tools and webdesign, but it could be expanded in the future.
 
 ## Installing Python
@@ -7,13 +5,13 @@ Python is a very powerful scripting language, that doesn't have a lot of the cum
 Go to https://www.python.org/downloads/ Download the latest stable version of 2.7 It should have simple installation instructions
 
 ### Fixing your PATH
-In somebodies infinite wisdom, when you install python it does not update your path to point to the Scripts folder, which is pretty important if you want to do anything but “Hello World”  We will have to update your system path, which requires admin privileges, and you have the potential of f-ing up.  I will be talking in terms of Windows 7, but I imagine it isn’t too different for 8 or 10.  Worst case, google how to update environment variables.
+In somebodies infinite wisdom, when you install python it does not update your path to point to the Scripts folder, which is pretty important if you want to do anything but â€œHello Worldâ€  We will have to update your system path, which requires admin privileges, and you have the potential of f-ing up.  I will be talking in terms of Windows 7, but I imagine it isnâ€™t too different for 8 or 10.  Worst case, google how to update environment variables.
 
-Open up explorer, and navigate to “Computer”
-Right click in empty space, and select “Properties”
-Click on “Advanced System Settings”, then “Environment Variables”
-You should see a window like this.  Go to the “Path” variable, and click edit
-You want to make sure that both `C:\<wherever python is>/` and `C:\<wherever python is>\Scripts` are in there.  Make sure that you don’t delete all the other garbage in there, that would probably wreck some havoc.  When you add the path, you delimiter them with a semicolon, like `<everything that was there before>;C:\Python27;C:\Python2\Scripts;`
+Open up explorer, and navigate to â€œComputerâ€
+Right click in empty space, and select â€œPropertiesâ€
+Click on â€œAdvanced System Settingsâ€, then â€œEnvironment Variablesâ€
+You should see a window like this.  Go to the â€œPathâ€ variable, and click edit
+You want to make sure that both `C:\<wherever python is>/` and `C:\<wherever python is>\Scripts` are in there.  Make sure that you donâ€™t delete all the other garbage in there, that would probably wreck some havoc.  When you add the path, you delimiter them with a semicolon, like `<everything that was there before>;C:\Python27;C:\Python2\Scripts;`
 Whenever you change envvars, you have to close any consoles you have open and reopen them.  There have been times at work where I have had to rage-logged-off for them to take effect.
 Close anything related to this.  The same thing happens with eclipse, shut it down and start it back up
 
