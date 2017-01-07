@@ -1,5 +1,3 @@
-## Eclipse
-
 Eclipse is a Java Integrated Development Environment (IDE). It's like a fancy text editor for writing code.
 
 Download [Eclipse IDE for C/C++ Developers](https://www.eclipse.org/downloads/) (yes, we're doing Java, but apparently this is the version we need). You'll have to click through to a file mirror.
