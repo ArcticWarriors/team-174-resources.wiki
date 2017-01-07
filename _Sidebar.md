@@ -3,14 +3,19 @@
 * [External Resources](External-Resources)
 
 ### [Tools](ToolsOverview)
-* [Eclipse](Eclipse)
-* [FRC Plugins](FrcPlugins)
-* [Python](Python)
 * [Git and GitHub](Git-and-GitHub)
+* [FRC Plugins](FrcPlugins)
 
 **Java**
 * [Coding Style](JavaCodingstyle)
+* [Eclipse](Eclipse)
 * [Fixing Eclipse Warnings](JavaWarnings)
+
+**Python**
+* [Python](Python)
+* [Extensions](PythonExtensions)
+* [PyDev](PyDev)
+* [Django](Django)
 
 ### Software
 * [Programming Basics](Programming-Basics)
