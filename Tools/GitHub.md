@@ -1,5 +1,3 @@
-## GitHub
-
 GitHub is a website for storing and sharing software source code. You're on GitHub right now!
 
 [Create an account](https://github.com/join) by choosing an appropriate username and clicking _Create an account_. Message [emddudley](https://github.com/emddudley) with your GitHub username and he will add you to the [Arctic Warriors](https://github.com/ArcticWarriors) organization on GitHub.
