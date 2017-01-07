@@ -2,14 +2,13 @@
 * [About Team 174](About-Team-174)
 * [External Resources](External-Resources)
 
-
-### [Tools/Devlopment Environment](ToolsOverview)
+### [Tools](ToolsOverview)
 * [Eclipse](Eclipse)
 * [FRC Plugins](FrcPlugins)
 * [Python](Python)
 * [Git and GitHub](Git-and-GitHub)
 
-### Eclipse for 174]
+#### Java
 * [174 Java Coding Style](JavaCodingstyle)
 * [Fixing Eclipse Warnings](JavaWarnings)
 
