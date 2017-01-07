@@ -19,6 +19,6 @@ Matplotlib is a tool that allows us to create dynamic plots with python. It uses
 `pip install matplotlib`
 
 ### Django
-Django is a tool that allows us to create a decently complicated backend for a web service. Websites like Instagram, Pinterest and The Onion all use Django to power their websites. We have a whole page on our wiki dedicated to [Django].
+Django is a tool that allows us to create a decently complicated backend for a web service. Websites like Instagram, Pinterest and The Onion all use Django to power their websites. We have a [whole page on our wiki](Django) dedicated to Django.
 
 `pip install django`
