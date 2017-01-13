@@ -5,6 +5,6 @@ Download and install these tools in order:
 1. [FRC Plugins](FrcPlugins)
 1. [GitHub for Windows](GitHub)
 1. [Python](Python)
-1. [PyDev](Python)
+1. [PyDev](PyDev)
 1. [Django](Django)
 1. [Android Studio](AndroidStudio)
