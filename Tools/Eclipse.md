@@ -7,6 +7,7 @@ Unzip the file to a logical location, such as `C:\Program Files\eclipse`. You ma
 When you run Eclipse for the first time it will prompt you for a workspace location. This is where it will save files. You can use the default location, or enter a custom one. I recommend creating a new workspace for every year, i.e. I (PJ) have workspaces in <default workspace root>/FIRST/snobot2015, <dwr>/FIRST/snobot2016, and <dwr>/FIRST/snobot2017.  This allows you to open multiple instances of eclipse to look at this years code and last years code at the same time, and can help to avoid naming confusion and other oddities.
 
 Then you may need to add Java to Eclipse. Once Eclipse is running take the following steps (quoted from the official documentation):
+NOTE: If you have a different version of Eclipse such as Neon you would chose that instead of Luna as stated below.
 
 > 1. Select Help, then Install New Software... from the menu bar.
 > 2. Click the dropdown and select the "Luna" site as shown.
