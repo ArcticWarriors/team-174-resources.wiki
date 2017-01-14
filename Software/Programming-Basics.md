@@ -50,6 +50,8 @@ You can also use several _comparison operators_ in your conditionals:
 
     if (driveSpeed < 0.5) { ... }
 
+In this example the code between the braces will only be executed if the value of `driveSpeed` is less than `0.5`.
+
 The comparison operators are:
 
 * `==`: Equal to
