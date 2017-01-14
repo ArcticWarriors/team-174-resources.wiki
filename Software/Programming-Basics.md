@@ -46,6 +46,28 @@ Conditionals look like:
 
 In this code there is a boolean variable named `condition`. If `condition`'s value is `true` then the robot executes the "drive forward" code in between the `{` and `}` braces. Otherwise, if its value is `false`, then it executes the "stop" code.
 
+You can also use several _comparison operators_ in your conditionals:
+
+    if (driveSpeed < 0.5) { ... }
+
+The comparison operators are:
+
+* `==`: Equal to
+* `!=`: Not equal to
+* `<`: Less than
+* `<=`: Less than or equal to
+* `>`: Greater than
+* `>=`: Greater than or equal to
+
+Lastly, you may want to test multiple conditions using boolean logic. You can use a conditional operator like this:
+
+    if (isDriving && isTurning) { ... }
+
+In this example the code between the braces will be executed if both `isDriving` and `isTurning` are both `true`. The conditional operators are:
+
+* `&&`: Boolean AND
+* `||`: Boolean OR
+
 ### Comments
 Sometimes we put notes in our code to remind ourselves what the purpose of a function or variable is. We call these _comments_. There are two types of comments: single-line and multi-line comments.
 
