@@ -1,3 +1,5 @@
+![](https://github.com/ArcticWarriors/team-174-resources/blob/master/SimulatorFrame.PNG)
+
 # Getting the software
 Grab the latest version of the simulator from [here.](https://github.com/pjreiniger/snobot2015).  There are many ways you can pull it down to your computer, if you have a github account you can use the built-in eclipse plugin.  If you have SourceTree you can follow the instructions for that [here].  If you don't have an account, you can download a zip file and place it somewhere on your computer
 
