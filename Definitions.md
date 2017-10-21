@@ -25,5 +25,6 @@ It's important to have a common vocabulary in order to talk about our code. Look
 * **parameter** (n.):
 * **potentiometer** (n.):
 * **roboRIO** (n.):
+* **solenoid** (n.):
 * **switch** (n.):
 * **variable** (n.):
