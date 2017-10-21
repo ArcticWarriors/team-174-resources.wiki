@@ -19,6 +19,7 @@
 
 ### Software
 * [Programming Basics](Programming-Basics)
+* [Definitions](Definitions)
 * [Simulator](SimulatorOverview)
 * [Robot Code](RobotOverview)
 * [Scouting](ScoutingOverview)
